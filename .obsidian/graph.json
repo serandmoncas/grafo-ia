@@ -1,0 +1,61 @@
+{
+  "showTags": false,
+  "showOrphans": true,
+  "hideUnresolved": false,
+  "colorGroups": [
+    {
+      "query": "path:fundamentos",
+      "color": {
+        "a": 1,
+        "rgb": 6000111
+      }
+    },
+    {
+      "query": "path:uso",
+      "color": {
+        "a": 1,
+        "rgb": 4175499
+      }
+    },
+    {
+      "query": "path:agentes",
+      "color": {
+        "a": 1,
+        "rgb": 15246141
+      }
+    },
+    {
+      "query": "path:claude",
+      "color": {
+        "a": 1,
+        "rgb": 14251863
+      }
+    },
+    {
+      "query": "path:desarrollo",
+      "color": {
+        "a": 1,
+        "rgb": 10185695
+      }
+    },
+    {
+      "query": "path:memoria",
+      "color": {
+        "a": 1,
+        "rgb": 2864064
+      }
+    },
+    {
+      "query": "path:etica",
+      "color": {
+        "a": 1,
+        "rgb": 14242639
+      }
+    }
+  ],
+  "repelStrength": 12,
+  "linkDistance": 180,
+  "centerStrength": 0.5,
+  "nodeSizeMultiplier": 1.2,
+  "showArrow": true
+}
