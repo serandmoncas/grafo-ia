@@ -27,9 +27,11 @@ for n in notas:
         else:
             rotos.append((os.path.relpath(n, RAIZ), href))
 
-raices = {"README.md", "CLAUDE.md"}
+# Gestión del proyecto (Método IA): se validan sus enlaces, pero no son nodos del grafo.
+GESTION = {"README.md", "CLAUDE.md", "PROYECTO.md", "voz.md"}
+es_nodo = lambda r: r not in GESTION and not r.startswith("docs" + os.sep)
 huerfanas = [os.path.relpath(n, RAIZ) for n, k in entrantes.items()
-             if k == 0 and os.path.relpath(n, RAIZ) not in raices]
+             if k == 0 and es_nodo(os.path.relpath(n, RAIZ))]
 
 print(f"{len(notas)} notas revisadas")
 for origen, href in rotos:

@@ -3,5 +3,12 @@
   "newLinkFormat": "relative",
   "alwaysUpdateLinks": true,
   "showUnsupportedFiles": false,
-  "userIgnoreFilters": []
+  "userIgnoreFilters": [
+    "docs/",
+    "PROYECTO.md",
+    "voz.md",
+    "CLAUDE.md",
+    "visor/",
+    "scripts/"
+  ]
 }
