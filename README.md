@@ -24,4 +24,8 @@ Un grafo de conocimiento sobre inteligencia artificial, Claude y desarrollo de s
 
 Las reglas para agregar nodos (a mano o con un agente de IA) están en [Cómo agregar un nodo](CONTRIBUIR.md).
 
+## Usarlo como memoria de una IA
+
+Abre esta carpeta con Claude Code (`claude` dentro de `grafo-ia`). El archivo [CLAUDE.md](CLAUDE.md) le dice cómo navegar el grafo para responder y cómo escribir nodos nuevos; la skill `agregar-concepto` hace lo segundo paso a paso.
+
 Relacionado: [Grafo de conocimiento](memoria/grafo-de-conocimiento.md) · [Obsidian](memoria/obsidian.md)
