@@ -1,5 +1,7 @@
 # Grafo de IA: instrucciones para agentes
 
+Este proyecto sigue el Método IA. Lee [`PROYECTO.md`](PROYECTO.md) antes de proponer trabajo.
+
 Este vault es un grafo de conocimiento sobre IA, Claude y desarrollo asistido por IA. Cada nota `.md` es un nodo (un concepto) y cada enlace markdown es una arista. Úsalo como memoria: es la fuente de verdad para responder preguntas del curso, y crece cuando aprendes algo nuevo.
 
 Entrada al grafo: [README.md](README.md). Cada carpeta tiene un `INDEX.md` con una línea por nodo.
