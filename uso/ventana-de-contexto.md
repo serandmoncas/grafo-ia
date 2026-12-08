@@ -11,6 +11,6 @@ Cantidad máxima de [tokens](../fundamentos/token.md) que un modelo puede consid
 
 Por eso la [Memoria de IA](../memoria/memoria-de-ia.md) persistente consiste en decidir qué traer a la ventana en cada momento.
 
-Relacionado: [Token](../fundamentos/token.md) · [Ingeniería de contexto](ingenieria-de-contexto.md) · [Memoria de IA](../memoria/memoria-de-ia.md) · [RAG (generación aumentada por recuperación)](rag.md)
+Relacionado: [Token](../fundamentos/token.md) · [Ingeniería de contexto](ingenieria-de-contexto.md) · [Memoria de IA](../memoria/memoria-de-ia.md) · [RAG (generación aumentada por recuperación)](rag.md) · [Caché de prompts y costos](cache-de-prompts.md)
 
 Arriba: [Usar un modelo: prompts y contexto](INDEX.md) · [Inicio](../README.md)

@@ -8,3 +8,4 @@ Up: [Inicio](../README.md)
 - [Pruebas y TDD con IA](tdd-con-ia.md): Desarrollo guiado por pruebas: escribir la prueba que falla, luego el código que la pasa, luego mejorar.
 - [Revisión de código con IA](revision-de-codigo-con-ia.md): Usar un modelo para revisar cambios: buscar errores, problemas de seguridad, código duplicado.
 - [Git y control de versiones](git.md): Sistema para guardar la historia de un proyecto en commits y trabajar en ramas.
+- [Evals (evaluaciones)](evals.md): Casos de prueba que miden qué tan bien funciona un modelo, un prompt o un agente.

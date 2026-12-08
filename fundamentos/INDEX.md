@@ -16,3 +16,4 @@ Up: [Inicio](../README.md)
 - [RLHF](rlhf.md): Aprendizaje por refuerzo con retroalimentación humana: personas comparan respuestas, se entrena un modelo de recompensa con esas preferencias y el Modelo de lenguaje grande (LLM) se optimiza para maximizarla.
 - [IA generativa](ia-generativa.md): IA que produce contenido nuevo: texto, código, imágenes, audio o video.
 - [Alucinación](alucinacion.md): Cuando un Modelo de lenguaje grande (LLM) afirma con seguridad algo falso o inventado: una cita, una función de código que no existe, un dato.
+- [Modelos abiertos y cerrados](modelos-abiertos-y-cerrados.md): Diferencia entre modelos que solo se usan por servicio y modelos de pesos abiertos que se pueden descargar.

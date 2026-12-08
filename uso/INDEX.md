@@ -9,3 +9,4 @@ Up: [Inicio](../README.md)
 - [RAG (generación aumentada por recuperación)](rag.md): Técnica en la que, antes de responder, se buscan fragmentos relevantes en una base de documentos (casi siempre con Embeddings) y se insertan en la Ventana de contexto.
 - [Razonamiento extendido](razonamiento-extendido.md): Capacidad de un modelo de "pensar" paso a paso antes de dar la respuesta final.
 - [Multimodalidad](multimodalidad.md): Capacidad de un modelo de trabajar con varios tipos de entrada o salida: texto, imágenes, PDF, audio.
+- [Caché de prompts y costos](cache-de-prompts.md): Cómo se cobra por token y cómo la caché abarata reenviar el mismo contexto.

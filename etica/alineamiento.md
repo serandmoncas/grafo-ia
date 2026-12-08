@@ -7,7 +7,7 @@ aliases: ["Alignment"]
 
 # Alineamiento
 
-Problema de lograr que un sistema de IA persiga los objetivos e intereses que realmente queremos, no una versión literal o distorsionada. Técnicas actuales: [RLHF](../fundamentos/rlhf.md), [IA constitucional](../claude/ia-constitucional.md), evaluaciones e interpretabilidad.
+Problema de lograr que un sistema de IA persiga los objetivos e intereses que realmente queremos, no una versión literal o distorsionada. Técnicas actuales: [RLHF](../fundamentos/rlhf.md), [IA constitucional](../claude/ia-constitucional.md), [evaluaciones](../desarrollo/evals.md) e [interpretabilidad](interpretabilidad.md).
 
 Relacionado: [Seguridad de la IA](seguridad-de-ia.md) · [RLHF](../fundamentos/rlhf.md) · [IA constitucional](../claude/ia-constitucional.md)
 

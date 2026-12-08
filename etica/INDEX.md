@@ -6,3 +6,4 @@ Up: [Inicio](../README.md)
 - [Alineamiento](alineamiento.md): Problema de lograr que un sistema de IA persiga los objetivos e intereses que realmente queremos, no una versión literal o distorsionada.
 - [Sesgo](sesgo.md): Los modelos aprenden de datos humanos y heredan sus sesgos: de género, cultura, idioma.
 - [Privacidad y datos](privacidad.md): Lo que se escribe en un Prompt o se conecta por MCP (Model Context Protocol) puede salir de tu equipo.
+- [Interpretabilidad](interpretabilidad.md): Campo que intenta entender qué pasa dentro de una red neuronal y por qué responde lo que responde.

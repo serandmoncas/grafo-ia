@@ -11,6 +11,6 @@ Desarrollo guiado por pruebas: escribir la prueba que falla, luego el código qu
 
 Se automatiza con [Hooks](../claude/hooks.md) y se protege con [Git y control de versiones](git.md).
 
-Relacionado: [Desarrollo guiado por especificación](especificacion.md) · [Revisión de código con IA](revision-de-codigo-con-ia.md) · [Alucinación](../fundamentos/alucinacion.md) · [Hooks](../claude/hooks.md)
+Relacionado: [Evals (evaluaciones)](evals.md) · [Desarrollo guiado por especificación](especificacion.md) · [Revisión de código con IA](revision-de-codigo-con-ia.md) · [Alucinación](../fundamentos/alucinacion.md) · [Hooks](../claude/hooks.md)
 
 Arriba: [Desarrollo de software asistido por IA](INDEX.md) · [Inicio](../README.md)

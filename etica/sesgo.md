@@ -9,7 +9,7 @@ aliases: ["Bias"]
 
 Los modelos aprenden de datos humanos y heredan sus sesgos: de género, cultura, idioma. Un [Modelo de lenguaje grande (LLM)](../fundamentos/llm.md) entrenado mayormente en inglés puede responder peor o con otros supuestos en español.
 
-Se mitiga con datos diversos, evaluación y pensamiento crítico de quien usa la herramienta.
+Se mitiga con datos diversos, [evaluación](../desarrollo/evals.md) y pensamiento crítico de quien usa la herramienta.
 
 Relacionado: [Seguridad de la IA](seguridad-de-ia.md) · [Modelo de lenguaje grande (LLM)](../fundamentos/llm.md) · [Alineamiento](alineamiento.md)
 

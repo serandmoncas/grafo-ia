@@ -7,7 +7,7 @@ aliases: ["Model Context Protocol"]
 
 # MCP (Model Context Protocol)
 
-Protocolo abierto creado por [Anthropic](../claude/anthropic.md) en 2024 para conectar modelos con herramientas y datos: un "puerto USB" para la IA. Un servidor MCP expone herramientas (Google Drive, GitHub, una base de datos) y cualquier cliente compatible, como [Claude Code](../claude/claude-code.md), las puede usar.
+Protocolo abierto que [Anthropic](../claude/anthropic.md) presentó el 25 de noviembre de 2024 ([anuncio](https://www.anthropic.com/news/model-context-protocol)) para conectar modelos con herramientas y datos. La documentación oficial lo compara con un puerto USB-C para la IA ([introducción](https://modelcontextprotocol.io/introduction)). Desde diciembre de 2025 lo gobierna la Agentic AI Foundation, un fondo de la Linux Foundation cofundado por Anthropic, Block y OpenAI ([anuncio](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)). Un servidor MCP expone herramientas (Google Drive, GitHub, una base de datos) y cualquier cliente compatible, como [Claude Code](../claude/claude-code.md), las puede usar.
 
 Un vault de Obsidian también se puede exponer por MCP, lo que permite que un [Agente de IA](agente.md) navegue un [Grafo de conocimiento](../memoria/grafo-de-conocimiento.md).
 
